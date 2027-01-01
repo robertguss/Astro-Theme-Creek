@@ -21,7 +21,7 @@ Today I'm excited to publicly share Astro: a new kind of static site builder tha
 
 This post marks the first public beta release of Astro. **Missing features and bugs are still to be expected at this early stage.** There are still some months to go before an official 1.0 release, but there are already several fast sites built with Astro in production today. We would love your early feedback as we move towards a v1.0 release later this year.
 
-> To learn more about Astro and start building your first site, check out [the project README.](https://github.com/snowpackjs/astro#-guides).
+> To learn more about Astro and start building your first site, check out [the project README.](https://github.com/withastro/astro#-guides).
 
 ## Getting Started
 
@@ -40,7 +40,7 @@ npm install
 npm run dev
 ```
 
-> To learn more about Astro and start building your first site, check out [the project README.](https://github.com/snowpackjs/astro#-guides).
+> To learn more about Astro and start building your first site, check out [the project README.](https://github.com/withastro/astro#-guides).
 
 ## How Astro Works
 
@@ -56,7 +56,7 @@ You can even [automatically defer components](https://codepen.io/jonneal/full/ZE
 
 This new approach to web architecture is called [islands architecture](https://jasonformat.com/islands-architecture/). We didn't coin the term, but Astro may have perfected the technique. We are confident that an HTML-first, JavaScript-only-as-needed approach is the best solution for the majority of content-based websites.
 
-> To learn more about Astro and start building your first site, check out [the project README.](https://github.com/snowpackjs/astro#-guides)
+> To learn more about Astro and start building your first site, check out [the project README.](https://github.com/withastro/astro#-guides)
 
 ## Embracing the Pit of Success
 
@@ -72,7 +72,7 @@ By building your site to static HTML by default, Astro makes it difficult (but n
 
 Astro is built by the team of open source developers behind [Snowpack](https://snowpack.dev) and [Skypack](https://skypack.dev), with additional contributions from the community.
 
-**Astro is and always will be free.** It is an open source project released under the [MIT license](https://github.com/snowpackjs/astro/blob/main/LICENSE).
+**Astro is and always will be free.** It is an open source project released under the [MIT license](https://github.com/withastro/astro/blob/main/LICENSE).
 
 We care deeply about building a more sustainable future for open source software. At the same time, we need to support Astro's development long-term. This requires money (donations alone aren't enough.)
 
@@ -82,4 +82,4 @@ If your company is as excited about Astro as we are, [we'd love to hear from you
 
 Finally, I'd like to give a **HUGE** thanks to the 300+ developers who joined our earliest private beta. Your feedback has been essential in shaping Astro into the tool it is today. If you're interested in getting involved (or just following along with development) please [join us on Discord.](https://astro.build/chat)
 
-> To learn more about Astro and start building your first site, check out [the project README.](https://github.com/snowpackjs/astro#-guides)
+> To learn more about Astro and start building your first site, check out [the project README.](https://github.com/withastro/astro#-guides)
